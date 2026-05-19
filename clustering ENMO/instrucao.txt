@@ -1,0 +1,1 @@
+Tem que definir seu acesso Mimo, para conseguir pegar os dados do dataexplore
